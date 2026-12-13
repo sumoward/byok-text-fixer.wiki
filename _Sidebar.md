@@ -5,6 +5,8 @@
 - [Architecture](Architecture)
 - [Usage and FAQ](Usage-and-FAQ)
 
+- [AI & Agent Lessons Learned](AI-Lessons-Learned)
+
 ---
 
 **Links**

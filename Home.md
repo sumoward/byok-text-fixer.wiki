@@ -10,6 +10,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — On-demand content script injection, word-diff rich-text replacement, provider clients, and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Modes & hotkeys, rich-text Undo behavior, Ollama CORS (`OLLAMA_ORIGINS`), permissions, and known limits
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Preserving rich-text formatting with word diffs, MV3 on-demand injection, and real-Chrome E2E tests
+
 ## What Was Explored Here
 
 - Unifying **OpenAI, Anthropic, Google Gemini, OpenAI-compatible servers (LM Studio / Groq / OpenRouter / vLLM), and local Ollama** behind a clean BYOK Chrome service worker
